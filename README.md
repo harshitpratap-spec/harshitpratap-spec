@@ -43,8 +43,8 @@ I am an engineering student pursuing my B.Tech in **Artificial Intelligence** I 
 ### 📊 GitHub Stats & Activity
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=your-username&show_icons=true&theme=nord" alt="GitHub Stats" width="400"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=your-username&layout=compact&theme=nord" alt="Top Languages" width="300"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=harshitpratap-spec&show_icons=true&theme=nord" alt="GitHub Stats" width="400"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshitpratap-spec&layout=compact&theme=nord" alt="Top Languages" width="300"/>
 </p>
 
 ---
