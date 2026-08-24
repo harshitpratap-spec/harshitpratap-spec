@@ -1,5 +1,5 @@
 ## Hi there 👋
-# Hi there, I'm Harshit Pratap! 👋 B.Tech Student in AI & ML 🤖
+# Hi there, I'm Harshit Pratap! 👋 B.Tech Student in AI 🤖
 
 I am an engineering student pursuing my B.Tech in **Artificial Intelligence** I love bridging the gap between mathematical theory and practical AI solutions, solving algorithmic challenges, and building intelligent applications.
 
